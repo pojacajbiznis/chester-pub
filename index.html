@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHESTER PUB | Doručak, tostovi i kobasice u Nišu</title>
+    <meta name="description"
+        content="Chester Pub - engleski doručak, topli tost sendviči, kobasice i pub specijaliteti uz pivo i dobro društvo.">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="chester-pub-logo.jpg">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="main-header">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="chester-pub-logo.jpg" alt="Chester Pub Logo">
+            </a>
+
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#hero">Početna</a></li>
+                    <li><a href="#menu">Meni</a></li>
+                    <li><a href="#delivery">Dostava</a></li>
+                    <li><a href="#featured">Izdvojeno</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero fade-in" id="hero">
+        <div class="container">
+            <h1>ENGLESKI<br>DORUČAK & PUB HRANA</h1>
+            <p>Jutarnji doručak, hrskavi tostovi, kobasice i specijaliteti za savršen početak dana ili večernje druženje.</p>
+            <a href="#menu" class="btn">Pogledaj Meni</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu fade-in" id="menu">
+        <div class="container">
+            <h2>Naš Meni</h2>
+
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">Sve</button>
+                <button class="filter-btn" data-filter="dorucak">Doručak</button>
+                <button class="filter-btn" data-filter="tost">Tost i sendviči</button>
+                <button class="filter-btn" data-filter="kobasice">Kobasice</button>
+                <button class="filter-btn" data-filter="prilozi">Prilozi</button>
+            </div>
+
+            <div class="menu-grid" id="menu-grid">
+                <!-- Doručak -->
+                <div class="menu-card" data-category="dorucak">
+                    <img src="img/engleski-dorucak.webp" alt="Engleski doručak" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Engleski doručak</h3>
+                        <p class="menu-desc">Jaja, kobasice, pečena slanina, pasulj, povrće i tost – klasičan engleski početak dana.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="dorucak">
+                    <img src="img/lagani-dorucak.webp" alt="Lagani doručak" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Lagani doručak</h3>
+                        <p class="menu-desc">Lagan izbor za jutra kada želite nešto ukusno, ali ne preteško.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="dorucak">
+                    <img src="img/jaja-na-oko.webp" alt="Jaja na oko" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Jaja na oko</h3>
+                        <p class="menu-desc">Dva jaja na oko, povrće i hleb – jednostavno, domaće i savršeno uz kafu.</p>
+                    </div>
+                </div>
+
+                <!-- Tost & sendviči -->
+                <div class="menu-card" data-category="tost">
+                    <img src="img/chester-tost.webp" alt="Chester tost" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Chester tost</h3>
+                        <p class="menu-desc">Tost sa topljenim sirom, šunkom i sosom – pub klasik za svako doba dana.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="tost">
+                    <img src="img/derby-tost.webp" alt="Derby tost" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Derby tost</h3>
+                        <p class="menu-desc">Bogati tost sa više slojeva sira i mesa za prave navijače dobrog ukusa.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="tost">
+                    <img src="img/club-sandwich.webp" alt="Club sandwich" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Club sandwich</h3>
+                        <p class="menu-desc">Troslojni sendvič sa piletinom, povrćem i sosom – idealan uz hladno pivo.</p>
+                    </div>
+                </div>
+
+                <!-- Kobasice & meso -->
+                <div class="menu-card" data-category="kobasice">
+                    <img src="img/alfred-veliki.webp" alt="Alfred Veliki" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Alfred Veliki</h3>
+                        <p class="menu-desc">Moćan tanjir sa kobasicama, krompirom i prilozima – pravi vladar pub stola.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="kobasice">
+                    <img src="img/richard-lavljeg-srca.webp" alt="Richard Lavljeg Srca" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Richard Lavljeg Srca</h3>
+                        <p class="menu-desc">Sočne kobasice sa bogatim prilozima za hrabre ljubitelje jakih ukusa.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="kobasice">
+                    <img src="img/grill-kobasice.webp" alt="Grill kobasice" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Grill kobasice</h3>
+                        <p class="menu-desc">Pečene na žaru, servirane uz sos i prilog – jednostavno i savršeno uz pivo.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="kobasice">
+                    <img src="img/pivska-kobasica-sa-dimljenim-kackavaljem.webp" alt="Pivska kobasica sa dimljenim kačkavaljem"
+                        class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pivska kobasica</h3>
+                        <p class="menu-desc">Pivska kobasica sa dimljenim kačkavaljem – meč made in heaven za svako pivo.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="kobasice">
+                    <img src="img/berlinska-kobasica-sa-pekarskim-krompirom.webp" alt="Berlinska kobasica sa pekarskim krompirom"
+                        class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Berlinska kobasica</h3>
+                        <p class="menu-desc">Berlinska kobasica uz zapečen krompir – pub verzija omiljene street food klase.</p>
+                    </div>
+                </div>
+
+                <!-- Piletina -->
+                <div class="menu-card" data-category="dorucak">
+                    <img src="img/cureci-komadici.webp" alt="Ćureći komadići" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Ćureći komadići</h3>
+                        <p class="menu-desc">Sočni komadići ćurećeg mesa sa krompirom – top izbor za hranljiv obrok.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="dorucak">
+                    <img src="img/piletina-sa-susamom-i-pohovanim-lukom.webp" alt="Piletina sa susamom i pohovanim lukom"
+                        class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Piletina sa susamom</h3>
+                        <p class="menu-desc">Hrskava piletina sa susamom i pohovanim lukom, savršena za deljenje.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="dorucak">
+                    <img src="img/pileca-krilca.webp" alt="Pileća krilca" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pileća krilca</h3>
+                        <p class="menu-desc">Začinjena, pečena krilca – najbolji prijatelj svakog sportskog prenosa.</p>
+                    </div>
+                </div>
+
+                <!-- Prilozi -->
+                <div class="menu-card" data-category="prilozi">
+                    <img src="img/pomfrit.webp" alt="Pomfrit" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pomfrit</h3>
+                        <p class="menu-desc">Zlatno prženi krompirići, idealni kao prilog ili za grickanje uz piće.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="prilozi">
+                    <img src="img/pekarski-krompir.webp" alt="Pekarski krompir" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pekarski krompir</h3>
+                        <p class="menu-desc">Zapečen krompir iz rerne, sa začinima, spolja hrskav – iznutra mekan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery Section -->
+    <section class="delivery fade-in" id="delivery">
+        <div class="container">
+            <h2>Naručite Dostavu</h2>
+            <p>Pub specijaliteti stižu direktno do vašeg stola.</p>
+            <div class="delivery-grid">
+                <a href="https://wolt.com/sr/srb/nis/restaurant/chester-pub" target="_blank"
+                    class="btn-delivery wolt-bg">
+                    <i class="fas fa-motorcycle"></i> Naruči na Wolt-u
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Section (simplified, no slider) -->
+    <section class="featured fade-in" id="featured">
+        <div class="container">
+            <h2>Izdvojeni Specijaliteti</h2>
+            <div class="featured-grid">
+                <div class="featured-card">
+                    <img src="img/engleski-dorucak.webp" alt="Engleski doručak" class="featured-img">
+                    <div class="featured-content">
+                        <h3>Engleski doručak</h3>
+                        <p>Kompletan tanjir koji spaja jaja, kobasice, pasulj i povrće – idealan za duge dane i lenja jutra.</p>
+                        <a href="#menu" class="btn">Vidi u meniju</a>
+                    </div>
+                </div>
+                <div class="featured-card">
+                    <img src="img/chester-tost.webp" alt="Chester tost" class="featured-img">
+                    <div class="featured-content">
+                        <h3>Chester tost</h3>
+                        <p>Debeli tost sa topljenim sirom i šunkom – jednostavan, topao i uvek pun pogodak.</p>
+                        <a href="#menu" class="btn">Poruči</a>
+                    </div>
+                </div>
+                <div class="featured-card">
+                    <img src="img/alfred-veliki.webp" alt="Alfred Veliki" class="featured-img">
+                    <div class="featured-content">
+                        <h3>Alfred Veliki</h3>
+                        <p>Veliki pub tanjir sa kobasicama i prilozima za one koji žele da podele obrok uz društvo i pivo.</p>
+                        <a href="#menu" class="btn">Istraži tanjir</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact fade-in" id="contact">
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Kontakt & Lokacija</h2>
+                    <p style="margin-bottom: 3rem;">Pub atmosfera u centru Niša – savršeno mesto za doručak, pauzu ili veče uz društvo.</p>
+
+                    <div>
+                        <h3>Adresa</h3>
+                        <p>Sedmog Jula 1, Niš</p>
+                    </div>
+
+                    <div>
+                        <h3>Telefon</h3>
+                        <p><a href="tel:0653203460" style="color: inherit; text-decoration: none;">065 320 3460</a></p>
+                    </div>
+
+                    <div>
+                        <h3>Radno Vreme</h3>
+                        <p>Ponedeljak – Četvrtak: 08:00 – 00:00</p>
+                        <p>Petak: 08:00 – 02:00</p>
+                        <p>Subota: 16:00 – 02:00</p>
+                        <p>Nedelja: Zatvoreno</p>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2902.8!2d21.8984496!3d43.3224979!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4755b16930cc0693%3A0x3436e14235ae187!2sChester%20Pub!5e0!3m2!1sen!2srs!4v1700000000001"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#" class="logo">
+                        <img src="chester-pub-logo.jpg" alt="Chester Pub Logo">
+                    </a>
+                    <p style="margin-top: 1.5rem;">Pub atmosfera, dobar doručak i hrana uz omiljeno piće.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/pub.chester/?hl=en" target="_blank"><i
+                                class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Navigacija</h3>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Početna</a></li>
+                        <li><a href="#menu">Meni</a></li>
+                        <li><a href="#featured">Izdvojeno</a></li>
+                        <li><a href="#contact">Kontakt</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Dostava</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://wolt.com/sr/srb/nis/restaurant/chester-pub" target="_blank">Wolt</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="text-align: center; color: #444; font-size: 13px; margin-top: 3rem;">
+                &copy; 2026 CHESTER PUB. Sva prava zadržana.<br>
+                <div style="margin-top: 10px; opacity: 0.8;">
+                    Napravio <a href="https://amplifybusiness.pro" target="_blank"
+                        style="color: inherit; text-decoration: none;">amplifybusiness.pro</a> <br>
+                    Instagram: <a href="https://www.instagram.com/pojacajbiznis" target="_blank"
+                        style="color: inherit; text-decoration: none;">instagram.com/pojacajbiznis</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Sticky Header
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Menu
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu').querySelector('ul');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            hamburger.querySelector('i').classList.toggle('fa-bars');
+            hamburger.querySelector('i').classList.toggle('fa-times');
+            document.getElementById('main-header').classList.toggle('menu-active');
+        });
+
+        // Close menu on link click
+        navMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                hamburger.querySelector('i').classList.add('fa-bars');
+                hamburger.querySelector('i').classList.remove('fa-times');
+                document.getElementById('main-header').classList.remove('menu-active');
+            });
+        });
+
+        // Filtering
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const menuItems = document.querySelectorAll('.menu-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filter = btn.dataset.filter;
+
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                menuItems.forEach(item => {
+                    if (filter === 'all' || item.dataset.category === filter) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('appear');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(sec => observer.observe(sec));
+    </script>
+</body>
+
+</html>
+

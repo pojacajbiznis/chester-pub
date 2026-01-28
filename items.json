@@ -1,0 +1,200 @@
+{
+    "item_0": {
+        "key": "alfred-veliki",
+        "name": "Alfred veliki",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/2393c0c8-2f60-11ed-8af6-a26b64f3672a_alfred_veliki.jpeg",
+        "desc": ""
+    },
+    "item_1": {
+        "key": "richard-lavljeg-srca",
+        "name": "Richard Lavljeg Srca",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/4108999e-2f60-11ed-a3f9-f6075317b9ff_richard_lavljeg_srca.jpeg",
+        "desc": ""
+    },
+    "item_2": {
+        "key": "club-sandwich",
+        "name": "Club sandwich",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/a443ea54-2f60-11ed-9566-266f98c356b6_club_sandwitch.jpeg",
+        "desc": ""
+    },
+    "item_3": {
+        "key": "piletina-sa-susamom-i-pohovanim-lukom",
+        "name": "Piletina sa susamom i pohovanim lukom",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/f49efdbe-327a-11ed-9a7a-eef357bf85fc_pohovana_piletina_sa_lukom.jpeg",
+        "desc": ""
+    },
+    "item_4": {
+        "key": "evdard-i-dugonogi",
+        "name": "Evdard I Dugonogi",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/59cc07f4-2f60-11ed-847f-0ea469d627cd_edvard_i_dugonogi.jpeg",
+        "desc": ""
+    },
+    "item_5": {
+        "key": "pekarski-krompir",
+        "name": "Pekarski krompir",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/93a022f6-2f62-11ed-ad92-f61004ee6294_pekarski_krompir.jpeg",
+        "desc": ""
+    },
+    "item_6": {
+        "key": "pomfrit",
+        "name": "Pomfrit",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/845775c4-2f62-11ed-9f63-a660a5ea1f32_pomfrit.jpeg",
+        "desc": ""
+    },
+    "item_7": {
+        "key": "chester-tost",
+        "name": "Chester tost",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/6a10e310-327a-11ed-85ae-22df2013fceb_chester_tost.jpeg",
+        "desc": ""
+    },
+    "item_8": {
+        "key": "grill-kobasice",
+        "name": "Grill kobasice",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/e55bbff6-2f62-11ed-a0de-72d8e351fcbf_grill_kobasica.jpeg",
+        "desc": ""
+    },
+    "item_9": {
+        "key": "berlinska-kobasica-s-sirom-i-krompirom",
+        "name": "Berlinska kobasica s sirom i krompirom",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/9dd3e2c8-327b-11ed-a25d-ea0cf4d5adea_berlinska_kobasica_obicna_i_sa_sirom_ista_slika_.jpeg",
+        "desc": ""
+    },
+    "item_10": {
+        "key": "derby-tost",
+        "name": "Derby tost",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/8b8c36f6-2f60-11ed-a201-266f98c356b6_derby_tost.jpeg",
+        "desc": ""
+    },
+    "item_11": {
+        "key": "omlet-sa-suvim-vratom-i-kackavaljem",
+        "name": "Omlet sa suvim vratom i kačkavaljem",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/02741248-2f61-11ed-b72d-9a518a8623a0_omlet_sa_sirom_i_sunkom___omlet_sa_suvim_vratom_i_kackavaljem.jpeg",
+        "desc": ""
+    },
+    "item_12": {
+        "key": "omlet-sa-sirom-i-sunkom",
+        "name": "Omlet sa sirom i šunkom",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/d31b20ae-2f60-11ed-ac21-6a854ea2847b_omlet_sa_sirom_i_sunkom___omlet_sa_suvim_vratom_i_kackavaljem.jpeg",
+        "desc": ""
+    },
+    "item_13": {
+        "key": "omlet-sa-kulenom",
+        "name": "Omlet sa kulenom",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/ed0de5d2-2f60-11ed-97b2-36402d52a8f9_omlet_sa_sirom_i_sunkom___omlet_sa_suvim_vratom_i_kackavaljem.jpeg",
+        "desc": ""
+    },
+    "item_14": {
+        "key": "omlet-sa-suvim-vratom-i-kackavaljem",
+        "name": "Omlet sa suvim vratom i kačkavaljem",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/02741248-2f61-11ed-b72d-9a518a8623a0_omlet_sa_sirom_i_sunkom___omlet_sa_suvim_vratom_i_kackavaljem.jpeg",
+        "desc": ""
+    },
+    "item_15": {
+        "key": "engleski-dorucak",
+        "name": "Engleski doručak",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/a8e13aac-2f61-11ed-a3e0-da573f21e087_engleski_dorucak.jpeg",
+        "desc": ""
+    },
+    "item_16": {
+        "key": "jaja-na-oko",
+        "name": "Jaja na oko",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/bccde8da-2f61-11ed-af54-42c62126eb65_jaja_na_oko.jpeg",
+        "desc": ""
+    },
+    "item_17": {
+        "key": "lagani-dorucak",
+        "name": "Lagani doručak",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/d664c458-2f61-11ed-b41e-7ec49360228a_lagani_dorucak.jpeg",
+        "desc": ""
+    },
+    "item_18": {
+        "key": "alfred-veliki",
+        "name": "Alfred veliki",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/2393c0c8-2f60-11ed-8af6-a26b64f3672a_alfred_veliki.jpeg",
+        "desc": ""
+    },
+    "item_19": {
+        "key": "richard-lavljeg-srca",
+        "name": "Richard Lavljeg Srca",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/4108999e-2f60-11ed-a3f9-f6075317b9ff_richard_lavljeg_srca.jpeg",
+        "desc": ""
+    },
+    "item_20": {
+        "key": "evdard-i-dugonogi",
+        "name": "Evdard I Dugonogi",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/59cc07f4-2f60-11ed-847f-0ea469d627cd_edvard_i_dugonogi.jpeg",
+        "desc": ""
+    },
+    "item_21": {
+        "key": "derby-tost",
+        "name": "Derby tost",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/8b8c36f6-2f60-11ed-a201-266f98c356b6_derby_tost.jpeg",
+        "desc": ""
+    },
+    "item_22": {
+        "key": "club-sandwich",
+        "name": "Club sandwich",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/a443ea54-2f60-11ed-9566-266f98c356b6_club_sandwitch.jpeg",
+        "desc": ""
+    },
+    "item_23": {
+        "key": "chester-tost",
+        "name": "Chester tost",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/6a10e310-327a-11ed-85ae-22df2013fceb_chester_tost.jpeg",
+        "desc": ""
+    },
+    "item_24": {
+        "key": "cureci-komadici",
+        "name": "Ćureći komadići",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/ced741e0-327a-11ed-b8a4-2a7f59c23356_cureci_komadici_sa_pekarskim_krompirom.jpeg",
+        "desc": ""
+    },
+    "item_25": {
+        "key": "piletina-sa-susamom-i-pohovanim-lukom",
+        "name": "Piletina sa susamom i pohovanim lukom",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/f49efdbe-327a-11ed-9a7a-eef357bf85fc_pohovana_piletina_sa_lukom.jpeg",
+        "desc": ""
+    },
+    "item_26": {
+        "key": "pivska-kobasica-sa-dimljenim-kackavaljem",
+        "name": "Pivska kobasica sa dimljenim kačkavaljem",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/1bb9c9c4-327b-11ed-9209-8e4ddbbf41e4_kobasica_sa_pohovanim_kackavaljem.jpeg",
+        "desc": ""
+    },
+    "item_27": {
+        "key": "berlinska-kobasica-sa-pekarskim-krompirom",
+        "name": "Berlinska kobasica sa pekarskim krompirom",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/7651b8ce-327b-11ed-a55d-eef357bf85fc_berlinska_kobasica_obicna_i_sa_sirom_ista_slika_.jpeg",
+        "desc": ""
+    },
+    "item_28": {
+        "key": "berlinska-kobasica-s-sirom-i-krompirom",
+        "name": "Berlinska kobasica s sirom i krompirom",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/9dd3e2c8-327b-11ed-a25d-ea0cf4d5adea_berlinska_kobasica_obicna_i_sa_sirom_ista_slika_.jpeg",
+        "desc": ""
+    },
+    "item_29": {
+        "key": "pileca-krilca",
+        "name": "Pileća krilca",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/5aa12ea0-2f62-11ed-a98d-7e65f7ec6e76_pileca_krilca.jpeg",
+        "desc": ""
+    },
+    "item_30": {
+        "key": "pomfrit",
+        "name": "Pomfrit",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/845775c4-2f62-11ed-9f63-a660a5ea1f32_pomfrit.jpeg",
+        "desc": ""
+    },
+    "item_31": {
+        "key": "pekarski-krompir",
+        "name": "Pekarski krompir",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/93a022f6-2f62-11ed-ad92-f61004ee6294_pekarski_krompir.jpeg",
+        "desc": ""
+    },
+    "item_32": {
+        "key": "grill-kobasice",
+        "name": "Grill kobasice",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6319c1c12a25d33e23af3854/e55bbff6-2f62-11ed-a0de-72d8e351fcbf_grill_kobasica.jpeg",
+        "desc": ""
+    }
+}
